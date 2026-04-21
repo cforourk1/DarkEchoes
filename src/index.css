@@ -1,0 +1,31 @@
+/* this is the background for the page. centered, min height is the page itself and now it
+displays right. Before it was just the top half of the picture.
+*/
+
+body {
+    background-image: url("cemetary.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+}
+
+/* background for episode card*/
+.detailCard {
+   border-style: solid;
+   border-color: #2b3034 3px;
+   padding: 1rem;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   color: rgb(219, 226, 232);
+   background-color: rgba(195, 198, 201, 0.25);
+   max-width: 15rem;
+   margin-top: 5rem;
+}
+
+.epList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: fit-content;
+}
+

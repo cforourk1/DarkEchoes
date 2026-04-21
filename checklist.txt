@@ -1,0 +1,17 @@
+🔲 episodes — the array from data.js
+🔲 selectedEpisode — the clicked episode
+
+Components needed:
+
+🔲 EpisodeList — renders the list of episode names
+🔲 EpisodeDetails — shows details or "select an episode" message
+🔲 App — wraps everything together
+
+Key new React things:
+
+useState for state instead of let
+import { episodeList } from './data' to get the data
+.map() with a key prop on each list item
+onClick instead of addEventListener
+
+Focus on class tonight first — this homework is very do
