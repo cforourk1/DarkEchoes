@@ -1,6 +1,8 @@
+//pull in state from react
 import { useState } from "react";
 import { episodeList} from "./data";
 
+//function to export episodes and list into use state
 export default function App() {
   const [episodes] = useState(episodeList);
   const [selectedEpisode, setSelectedEpisode] = useState();
@@ -24,10 +26,11 @@ export default function App() {
         <p>
           <strong>Episode Details</strong>:<br></br>{selectedEpisode.description}
         </p>
+        <button className="watch">Watch Now</button>
       </div>
     );
   }
- /** List of puppies that a user can select from */
+ /** List of episodes that a user can select from */
   function SeasonDetails() {
     return (
       <div className="epList">
